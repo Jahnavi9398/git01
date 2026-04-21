@@ -1,4 +1,4 @@
-a = input("Enter a string: ")
+a = "mom"
 if a == a[::-1]:
    print("It is a palindrome")
 else:
